@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/CSS3-252A33?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-### Ferramentas & Ambientes
+### Ferramentas
 
 <p>
   <img src="https://img.shields.io/badge/Git-2D2F33?style=for-the-badge&logo=git&logoColor=white" />
