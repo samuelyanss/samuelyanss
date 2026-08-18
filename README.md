@@ -13,7 +13,7 @@
 
 - 🎓 Cursando **Bacharelado em Inteligência Artificial** — Universidade Federal de Ouro Preto (UFOP), 2026 - presente
 - 💻 Técnico em Informática — Colégio Vital Brasil, 2021 - 2023
-- 📍 Baseado em Belo Horizonte, MG - Brasil
+- 📍 Ouro Preto, MG - Brasil
 - 🚀 Foco em **Inteligência Artificial, programação e desenvolvimento de projetos práticos**
 - 📚 Em constante aprendizado, sempre explorando novas tecnologias
 - 💬 Aberto para trocar ideias sobre IA, programação e projetos
